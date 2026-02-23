@@ -1,0 +1,9 @@
+BUNDLE_DISPLAY_NAME = InterBuild
+BUNDLE_IDENTIFIER = myapp.interbuild
+
+PRODUCT_BUNDLE_IDENTIFIER = $(BUNDLE_IDENTIFIER)$(BUNDLE_IDENTIFIER_APPEND)
+
+RUNTIME_URL = https:\/\/smartchef.apps.eu-1c.mendixcloud.com
+
+PRODUCT_NAME = InterBuild
+HERMES_ENABLED = YES
